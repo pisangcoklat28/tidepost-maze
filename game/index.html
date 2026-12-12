@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidepost — Pos Terakhir Kampung Tenggelam</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%AE%3C/text%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden; background: #07171d;
+    display: grid; place-items: center;
+  }
+  #game {
+    display: block; touch-action: none; border-radius: 6px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Tidepost: antar tiga surat lewat labirin kampung tenggelam, hindari roh air, lalu capai sampan sebelum pasang habis"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
